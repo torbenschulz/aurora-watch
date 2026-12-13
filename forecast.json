@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T20:37:11Z",
+ "updatedAt": "2026-12-13T19:51:29Z",
  "thresholds": {
   "kp": 3.0,
   "cloud": 40.0,
@@ -10,9 +10,9 @@
   "clouds": "MET Norway Locationforecast"
  },
  "nights": [
-  "2026-12-13",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "cities": [
   {
@@ -22,32 +22,32 @@
    "iata": "TOS",
    "nights": [
     {
-     "date": "2026-12-13",
-     "kp": 3.67,
+     "date": "2026-12-14",
+     "kp": 3.0,
      "kpSource": "3h",
      "cloud": 0,
      "good": true,
      "hasData": true
     },
     {
-     "date": "2026-12-14",
-     "kp": 3.0,
+     "date": "2026-12-15",
+     "kp": 2.67,
      "kpSource": "3h",
-     "cloud": 3,
-     "good": true,
+     "cloud": 95,
+     "good": false,
      "hasData": true
     },
     {
-     "date": "2026-12-15",
-     "kp": 3.0,
+     "date": "2026-12-16",
+     "kp": 2.0,
      "kpSource": "outlook",
-     "cloud": 100,
+     "cloud": 98,
      "good": false,
      "hasData": true
     }
    ],
-   "goodNights": 2,
-   "verdict": "good"
+   "goodNights": 1,
+   "verdict": "bad"
   },
   {
    "id": "kiruna",
@@ -56,32 +56,32 @@
    "iata": "KRN",
    "nights": [
     {
-     "date": "2026-12-13",
-     "kp": 3.67,
-     "kpSource": "3h",
-     "cloud": 29,
-     "good": true,
-     "hasData": true
-    },
-    {
      "date": "2026-12-14",
      "kp": 3.0,
      "kpSource": "3h",
-     "cloud": 33,
+     "cloud": 7,
      "good": true,
      "hasData": true
     },
     {
      "date": "2026-12-15",
-     "kp": 3.0,
+     "kp": 2.67,
+     "kpSource": "3h",
+     "cloud": 98,
+     "good": false,
+     "hasData": true
+    },
+    {
+     "date": "2026-12-16",
+     "kp": 2.0,
      "kpSource": "outlook",
      "cloud": 100,
      "good": false,
      "hasData": true
     }
    ],
-   "goodNights": 2,
-   "verdict": "good"
+   "goodNights": 1,
+   "verdict": "bad"
   },
   {
    "id": "rovaniemi",
@@ -90,31 +90,31 @@
    "iata": "RVN",
    "nights": [
     {
-     "date": "2026-12-13",
-     "kp": 3.67,
-     "kpSource": "3h",
-     "cloud": 0,
-     "good": true,
-     "hasData": true
-    },
-    {
      "date": "2026-12-14",
      "kp": 3.0,
      "kpSource": "3h",
-     "cloud": 88,
+     "cloud": 62,
      "good": false,
      "hasData": true
     },
     {
      "date": "2026-12-15",
-     "kp": 3.0,
+     "kp": 2.67,
+     "kpSource": "3h",
+     "cloud": 100,
+     "good": false,
+     "hasData": true
+    },
+    {
+     "date": "2026-12-16",
+     "kp": 2.0,
      "kpSource": "outlook",
      "cloud": 100,
      "good": false,
      "hasData": true
     }
    ],
-   "goodNights": 1,
+   "goodNights": 0,
    "verdict": "bad"
   }
  ]
