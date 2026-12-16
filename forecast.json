@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T22:20:06Z",
+ "updatedAt": "2026-12-16T15:54:37Z",
  "thresholds": {
   "kp": 3.0,
   "cloud": 40.0,
@@ -10,9 +10,9 @@
   "clouds": "MET Norway Locationforecast"
  },
  "nights": [
-  "2026-12-15",
-  "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19"
  ],
  "cities": [
   {
@@ -22,7 +22,15 @@
    "iata": "TOS",
    "nights": [
     {
-     "date": "2026-12-15",
+     "date": "2026-12-17",
+     "kp": 3.0,
+     "kpSource": "3h",
+     "cloud": 77,
+     "good": false,
+     "hasData": true
+    },
+    {
+     "date": "2026-12-18",
      "kp": 2.67,
      "kpSource": "3h",
      "cloud": 90,
@@ -30,18 +38,10 @@
      "hasData": true
     },
     {
-     "date": "2026-12-16",
-     "kp": 3.0,
-     "kpSource": "3h",
-     "cloud": 67,
-     "good": false,
-     "hasData": true
-    },
-    {
-     "date": "2026-12-17",
-     "kp": 4.0,
+     "date": "2026-12-19",
+     "kp": 2.0,
      "kpSource": "outlook",
-     "cloud": 94,
+     "cloud": 99,
      "good": false,
      "hasData": true
     }
@@ -56,24 +56,24 @@
    "iata": "KRN",
    "nights": [
     {
-     "date": "2026-12-15",
-     "kp": 2.67,
-     "kpSource": "3h",
-     "cloud": 92,
-     "good": false,
-     "hasData": true
-    },
-    {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "kp": 3.0,
      "kpSource": "3h",
-     "cloud": 75,
+     "cloud": 77,
      "good": false,
      "hasData": true
     },
     {
-     "date": "2026-12-17",
-     "kp": 4.0,
+     "date": "2026-12-18",
+     "kp": 2.67,
+     "kpSource": "3h",
+     "cloud": 98,
+     "good": false,
+     "hasData": true
+    },
+    {
+     "date": "2026-12-19",
+     "kp": 2.0,
      "kpSource": "outlook",
      "cloud": 100,
      "good": false,
@@ -90,15 +90,7 @@
    "iata": "RVN",
    "nights": [
     {
-     "date": "2026-12-15",
-     "kp": 2.67,
-     "kpSource": "3h",
-     "cloud": 100,
-     "good": false,
-     "hasData": true
-    },
-    {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "kp": 3.0,
      "kpSource": "3h",
      "cloud": 100,
@@ -106,8 +98,16 @@
      "hasData": true
     },
     {
-     "date": "2026-12-17",
-     "kp": 4.0,
+     "date": "2026-12-18",
+     "kp": 2.67,
+     "kpSource": "3h",
+     "cloud": 100,
+     "good": false,
+     "hasData": true
+    },
+    {
+     "date": "2026-12-19",
+     "kp": 2.0,
      "kpSource": "outlook",
      "cloud": 100,
      "good": false,
