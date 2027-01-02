@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T13:31:49Z",
+ "updatedAt": "2027-01-02T12:04:28Z",
  "thresholds": {
   "kp": 3.0,
   "cloud": 40.0,
@@ -10,9 +10,9 @@
   "clouds": "MET Norway Locationforecast"
  },
  "nights": [
-  "2027-01-02",
   "2027-01-03",
-  "2027-01-04"
+  "2027-01-04",
+  "2027-01-05"
  ],
  "cities": [
   {
@@ -22,26 +22,26 @@
    "iata": "TOS",
    "nights": [
     {
-     "date": "2027-01-02",
-     "kp": 2.0,
+     "date": "2027-01-03",
+     "kp": 2.67,
      "kpSource": "3h",
      "cloud": 99,
      "good": false,
      "hasData": true
     },
     {
-     "date": "2027-01-03",
-     "kp": 2.33,
+     "date": "2027-01-04",
+     "kp": 2.0,
      "kpSource": "3h",
-     "cloud": 93,
+     "cloud": 98,
      "good": false,
      "hasData": true
     },
     {
-     "date": "2027-01-04",
+     "date": "2027-01-05",
      "kp": 2.0,
      "kpSource": "outlook",
-     "cloud": 91,
+     "cloud": 99,
      "good": false,
      "hasData": true
     }
@@ -56,26 +56,26 @@
    "iata": "KRN",
    "nights": [
     {
-     "date": "2027-01-02",
-     "kp": 2.0,
-     "kpSource": "3h",
-     "cloud": 97,
-     "good": false,
-     "hasData": true
-    },
-    {
      "date": "2027-01-03",
-     "kp": 2.33,
+     "kp": 2.67,
      "kpSource": "3h",
-     "cloud": 100,
+     "cloud": 21,
      "good": false,
      "hasData": true
     },
     {
      "date": "2027-01-04",
      "kp": 2.0,
+     "kpSource": "3h",
+     "cloud": 75,
+     "good": false,
+     "hasData": true
+    },
+    {
+     "date": "2027-01-05",
+     "kp": 2.0,
      "kpSource": "outlook",
-     "cloud": 37,
+     "cloud": 98,
      "good": false,
      "hasData": true
     }
@@ -90,26 +90,26 @@
    "iata": "RVN",
    "nights": [
     {
-     "date": "2027-01-02",
-     "kp": 2.0,
-     "kpSource": "3h",
-     "cloud": 100,
-     "good": false,
-     "hasData": true
-    },
-    {
      "date": "2027-01-03",
-     "kp": 2.33,
+     "kp": 2.67,
      "kpSource": "3h",
-     "cloud": 100,
+     "cloud": 95,
      "good": false,
      "hasData": true
     },
     {
      "date": "2027-01-04",
      "kp": 2.0,
+     "kpSource": "3h",
+     "cloud": 98,
+     "good": false,
+     "hasData": true
+    },
+    {
+     "date": "2027-01-05",
+     "kp": 2.0,
      "kpSource": "outlook",
-     "cloud": 99,
+     "cloud": 100,
      "good": false,
      "hasData": true
     }
